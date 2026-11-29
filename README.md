@@ -62,7 +62,7 @@ For detailed tasks and milestones, see **[ROADMAP.md](./ROADMAP.md)**.
 
 *The stack may change depending on project requirements.*
 
-## # Repository Structure
+## 📁 Repository Structure
 
 ```text
 web-security-roadmap/
@@ -71,13 +71,28 @@ web-security-roadmap/
 ├── ROADMAP.md
 ├── CONTRIBUTING.md
 │
+├── projects/
+│   ├── 01-password-security-analyzer/
+│   ├── 02-phishing-awareness-simulator/
+│   ├── 03-secure-authentication-system/
+│   ├── 04-web-security-scanner/
+│   ├── 05-vulnerability-management-platform/
+│   ├── 06-mini-ctf-platform/
+│   ├── 07-mini-siem-dashboard/
+│   ├── 08-bug-bounty-management-platform/
+│   └── 09-cyber-range-security-lab/
+│
 └── docs/
     ├── project-notes/
     ├── architecture/
     └── security-reports/
 ```
 
-Individual projects can be developed in separate repositories and linked here.
+All projects will be developed progressively within this repository according to the roadmap.
+
+Project directories will be created as development begins. Each project will eventually contain its own source code, documentation, and related resources.
+
+The `docs/` directory will be used for shared documentation, architecture designs, project notes, and security reports.
 
 ## # Progress Tracking
 
