@@ -2,7 +2,7 @@
 
 A collaborative learning project between a **Web Developer** and a **Cybersecurity / Ethical Hacking Enthusiast**.
 
-Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk belajar membangun aplikasi web yang aman sekaligus memahami cara menguji keamanannya secara etis.
+This repository contains a roadmap, documentation, progress tracking, and a collection of projects for learning how to build secure web applications, while also understanding how to ethically test their security.
 
 ## # Our Goals
 
@@ -23,7 +23,7 @@ Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk 
 
 ## # Project Roadmap
 
-Roadmap ini dirancang untuk dikerjakan secara bertahap selama kurang lebih 6 bulan.
+This roadmap is designed to be implemented in stages over a period of approximately 6 months.
 
 | No. | Project | Main Focus | Status |
 |---|---|---|---|
