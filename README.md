@@ -1,10 +1,10 @@
-# 🛡️ Web Development & Cybersecurity Roadmap
+# # Web Development & Cybersecurity Roadmap
 
 A collaborative learning project between a **Web Developer** and a **Cybersecurity / Ethical Hacking Enthusiast**.
 
 Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk belajar membangun aplikasi web yang aman sekaligus memahami cara menguji keamanannya secara etis.
 
-## 🎯 Our Goals
+## # Our Goals
 
 - Improve web development skills through real projects.
 - Learn practical cybersecurity concepts.
@@ -13,7 +13,7 @@ Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk 
 - Practice teamwork, documentation, and Git collaboration.
 - Build a portfolio of completed projects.
 
-## 👥 Team Roles
+## # Team Roles
 
 | Role | Responsibilities |
 |---|---|
@@ -21,7 +21,7 @@ Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk 
 | Security Enthusiast | Threat modeling, security testing, vulnerability assessment, security documentation |
 | Both | Planning, code review, testing, documentation, and project evaluation |
 
-## 🗺️ Project Roadmap
+## # Project Roadmap
 
 Roadmap ini dirancang untuk dikerjakan secara bertahap selama kurang lebih 6 bulan.
 
@@ -39,7 +39,7 @@ Roadmap ini dirancang untuk dikerjakan secara bertahap selama kurang lebih 6 bul
 
 For detailed tasks and milestones, see **[ROADMAP.md](./ROADMAP.md)**.
 
-## 🧰 Tech Stack
+## # Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -54,7 +54,7 @@ For detailed tasks and milestones, see **[ROADMAP.md](./ROADMAP.md)**.
 
 *The stack may change depending on project requirements.*
 
-## 📁 Repository Structure
+## # Repository Structure
 
 ```text
 web-security-roadmap/
@@ -71,7 +71,7 @@ web-security-roadmap/
 
 Individual projects can be developed in separate repositories and linked here.
 
-## 📈 Progress Tracking
+## # Progress Tracking
 
 We use GitHub Issues and Projects to track tasks, bugs, and milestones.
 
@@ -82,7 +82,7 @@ Status legend:
 - 🟩 Completed
 - 🟥 Blocked
 
-## 🔐 Ethical & Safety Guidelines
+## # Ethical & Safety Guidelines
 
 All security activities must follow these principles:
 
@@ -94,7 +94,7 @@ All security activities must follow these principles:
 6. Document findings clearly and focus on remediation.
 7. Respect privacy, applicable laws, and responsible disclosure practices.
 
-## 🤝 Collaboration Workflow
+## # Collaboration Workflow
 
 1. Discuss the feature or task before starting.
 2. Create a GitHub Issue.
@@ -104,7 +104,7 @@ All security activities must follow these principles:
 6. Review and test each other's work.
 7. Merge after approval.
 
-## 🏁 Final Goals
+## # Final Goals
 
 By completing this roadmap, we aim to have:
 
