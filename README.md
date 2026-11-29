@@ -1,1 +1,121 @@
-# TheCryMen
+# 🛡️ Web Development & Cybersecurity Roadmap
+
+A collaborative learning project between a **Web Developer** and a **Cybersecurity / Ethical Hacking Enthusiast**.
+
+Repository ini berisi roadmap, dokumentasi, progress, dan kumpulan proyek untuk belajar membangun aplikasi web yang aman sekaligus memahami cara menguji keamanannya secara etis.
+
+## 🎯 Our Goals
+
+- Improve web development skills through real projects.
+- Learn practical cybersecurity concepts.
+- Understand common web vulnerabilities and how to prevent them.
+- Build secure applications using modern technologies.
+- Practice teamwork, documentation, and Git collaboration.
+- Build a portfolio of completed projects.
+
+## 👥 Team Roles
+
+| Role | Responsibilities |
+|---|---|
+| Web Developer | Frontend, backend, database, API, authentication, deployment |
+| Security Enthusiast | Threat modeling, security testing, vulnerability assessment, security documentation |
+| Both | Planning, code review, testing, documentation, and project evaluation |
+
+## 🗺️ Project Roadmap
+
+Roadmap ini dirancang untuk dikerjakan secara bertahap selama kurang lebih 6 bulan.
+
+| No. | Project | Main Focus | Status |
+|---|---|---|---|
+| 01 | Password Security Analyzer | Password security awareness | ⬜ Not Started |
+| 02 | Phishing Awareness Simulator | Security education | ⬜ Not Started |
+| 03 | Secure Authentication System | Secure web development | ⬜ Not Started |
+| 04 | Web Security Scanner | Defensive security testing | ⬜ Not Started |
+| 05 | Vulnerability Management Platform | Vulnerability tracking | ⬜ Not Started |
+| 06 | Mini CTF Platform | Cybersecurity learning | ⬜ Not Started |
+| 07 | Mini SIEM Dashboard | Security monitoring | ⬜ Not Started |
+| 08 | Bug Bounty Management Platform | Vulnerability reporting | ⬜ Not Started |
+| 09 | Cyber Range / Security Lab | Controlled security practice | ⬜ Not Started |
+
+For detailed tasks and milestones, see **[ROADMAP.md](./ROADMAP.md)**.
+
+## 🧰 Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, React / Next.js |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL |
+| Styling | Tailwind CSS |
+| API Testing | Postman |
+| Security Testing | OWASP ZAP |
+| Version Control | Git & GitHub |
+| Deployment | Vercel / Railway |
+
+*The stack may change depending on project requirements.*
+
+## 📁 Repository Structure
+
+```text
+web-security-roadmap/
+│
+├── README.md
+├── ROADMAP.md
+├── CONTRIBUTING.md
+│
+└── docs/
+    ├── project-notes/
+    ├── architecture/
+    └── security-reports/
+```
+
+Individual projects can be developed in separate repositories and linked here.
+
+## 📈 Progress Tracking
+
+We use GitHub Issues and Projects to track tasks, bugs, and milestones.
+
+Status legend:
+
+- ⬜ Not Started
+- 🟨 In Progress
+- 🟩 Completed
+- 🟥 Blocked
+
+## 🔐 Ethical & Safety Guidelines
+
+All security activities must follow these principles:
+
+1. Only test applications and systems that we own or have explicit permission to test.
+2. Use intentionally vulnerable applications or isolated labs for practice.
+3. Never collect real users' passwords or private information.
+4. Never access, modify, or delete data without authorization.
+5. Avoid disruptive testing against public systems.
+6. Document findings clearly and focus on remediation.
+7. Respect privacy, applicable laws, and responsible disclosure practices.
+
+## 🤝 Collaboration Workflow
+
+1. Discuss the feature or task before starting.
+2. Create a GitHub Issue.
+3. Create a separate branch for the task.
+4. Work on the assigned part.
+5. Open a Pull Request.
+6. Review and test each other's work.
+7. Merge after approval.
+
+## 🏁 Final Goals
+
+By completing this roadmap, we aim to have:
+
+- 9 educational web development and cybersecurity projects.
+- A portfolio demonstrating our collaboration.
+- Better understanding of secure web development.
+- Experience with security documentation and defensive testing.
+- A consistent GitHub contribution history.
+
+---
+
+**Learn. Build. Test. Secure.**
+
+*Made for learning, collaboration, and responsible cybersecurity practice.*
