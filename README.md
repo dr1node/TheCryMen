@@ -6,11 +6,11 @@ This repository contains a roadmap, documentation, progress tracking, and a coll
 
 ## # Thanks To
 
-<a href="https://github.com/dr1node/TheCryMen/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen&max=100" />
-</a>
+All contributors are automatically tracked by GitHub.
 
-[View All Contributors](https://github.com/dr1node/TheCryMen/graphs/contributors)
+[![View Contributors](https://img.shields.io/badge/Contributors-View%20All-blue?logo=github)](https://github.com/dr1node/TheCryMen/graphs/contributors)
+
+[View Contributor Graph](https://github.com/dr1node/TheCryMen/graphs/contributors)
 
 ## # Our Goals
 
