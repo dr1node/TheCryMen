@@ -7,7 +7,7 @@ This repository contains a roadmap, documentation, progress tracking, and a coll
 ## # Thanks To
 
 <a href="https://github.com/dr1node/TheCryMen/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen" alt="Contributors" />
+  <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen&max=100" />
 </a>
 
 [View All Contributors](https://github.com/dr1node/TheCryMen/graphs/contributors)
