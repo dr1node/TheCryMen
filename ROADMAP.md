@@ -1,8 +1,8 @@
-# 🚀 Web Development × Cybersecurity Collaboration Roadmap
+# # Web Development × Cybersecurity Collaboration Roadmap
 
 > A 6-month collaborative learning roadmap combining Full-Stack Web Development and Ethical Hacking.
 
-## 🎯 Project Goals
+## # Project Goals
 
 This collaboration aims to build practical projects that combine:
 
@@ -19,7 +19,7 @@ This collaboration aims to build practical projects that combine:
 
 ---
 
-# 🗺️ 6-Month Roadmap
+# # 6-Month Roadmap
 
 ## Phase 1 — Foundation (Month 1)
 
@@ -343,7 +343,7 @@ Primary responsibilities:
 - Project planning.
 - Final presentation.
 
-# 📂 Recommended Repository Structure
+# # Recommended Repository Structure
 
 ```text
 cybersec-collaboration/
@@ -374,7 +374,7 @@ cybersec-collaboration/
     └── PULL_REQUEST_TEMPLATE.md
 ```
 
-# 🔄 GitHub Workflow
+# # GitHub Workflow
 
 ### Branch Naming
 
@@ -410,7 +410,7 @@ refactor: improve API structure
 7. Merge into develop.
 8. Release stable versions through main.
 
-# 📋 Project Completion Checklist
+# # Project Completion Checklist
 
 For every project:
 
@@ -426,7 +426,7 @@ For every project:
 - [ ] Demo deployed where appropriate.
 - [ ] Final report completed.
 
-# 🔐 Ethical Hacking Rules
+# # Ethical Hacking Rules
 
 All security testing must follow responsible security practices.
 
@@ -438,7 +438,7 @@ All security testing must follow responsible security practices.
 6. Document findings responsibly.
 7. Prioritize remediation over exploitation.
 
-# 🏆 Final Goals
+# # Final Goals
 
 By the end of this roadmap, the team should have:
 
