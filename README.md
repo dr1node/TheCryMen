@@ -4,7 +4,7 @@ A collaborative learning project between a **Web Developer** and a **Cybersecuri
 
 This repository contains a roadmap, documentation, progress tracking, and a collection of projects for learning how to build secure web applications, while also understanding how to ethically test their security.
 
-## # Live Contributors
+## # Thanks To
 
 <a href="https://github.com/dr1node/TheCryMen/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen" alt="Contributors" />
