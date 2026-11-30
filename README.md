@@ -4,22 +4,27 @@ A collaborative learning project between a **Web Developer** and a **Cybersecuri
 
 This repository contains a roadmap, documentation, progress tracking, and a collection of projects for learning how to build secure web applications, while also understanding how to ethically test their security.
 
-## # Thanks To Contributors
 
-Thanks to everyone who contributes to this project!
+## Thanks to Contributors
 
-<!-- Contributors: automatically updated by GitHub --><a href="https://github.com/dr1node/TheCryMen/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen" />
-</a>View the full "Contributors Graph" (https://github.com/dr1node/TheCryMen/graphs/contributors).
+Thank you to everyone who has contributed to making **TheCryMen** better!
+
+<!-- Contributors: automatically updated by GitHub -->
+<a href="https://github.com/dr1node/TheCryMen/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dr1node/TheCryMen" alt="Contributors" />
+</a>
+
+View the full [Contributors Graph](https://github.com/dr1node/TheCryMen/graphs/contributors).
 
 ---
 
-# Repository Activity
+## Repository Activity
 
-""Contributors" (https://img.shields.io/github/contributors/dr1node/TheCryMen)" (https://github.com/dr1node/TheCryMen/graphs/contributors)
-""Last Commit" (https://img.shields.io/github/last-commit/dr1node/TheCryMen)" (https://github.com/dr1node/TheCryMen/commits/main)
-""Issues" (https://img.shields.io/github/issues/dr1node/TheCryMen)" (https://github.com/dr1node/TheCryMen/issues)
-""Pull Requests" (https://img.shields.io/github/issues-pr/dr1node/TheCryMen)" (https://github.com/dr1node/TheCryMen/pulls)
+[![Contributors](https://img.shields.io/github/contributors/dr1node/TheCryMen?style=for-the-badge)](https://github.com/dr1node/TheCryMen/graphs/contributors)
+[![Last Commit](https://img.shields.io/github/last-commit/dr1node/TheCryMen?style=for-the-badge)](https://github.com/dr1node/TheCryMen/commits/main)
+[![Issues](https://img.shields.io/github/issues/dr1node/TheCryMen?style=for-the-badge)](https://github.com/dr1node/TheCryMen/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/dr1node/TheCryMen?style=for-the-badge)](https://github.com/dr1node/TheCryMen/pulls)
+
 
 ## # Our Goals
 
