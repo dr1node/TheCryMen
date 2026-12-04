@@ -49,7 +49,7 @@ This roadmap is designed to be implemented in stages over a period of approximat
 
 | No. | Project | Main Focus | Status |
 |---|---|---|---|
-| 01 | Password Security Analyzer | Password security awareness | ⬜ Not Started |
+| 01 | Password Security Analyzer | Password security awareness | Done |
 | 02 | Phishing Awareness Simulator | Security education | ⬜ Not Started |
 | 03 | Secure Authentication System | Secure web development | ⬜ Not Started |
 | 04 | Web Security Scanner | Defensive security testing | ⬜ Not Started |
