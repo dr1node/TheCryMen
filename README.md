@@ -76,7 +76,7 @@ Project 01 provides client-side password checks and a qualified entropy estimate
 
 *The stack may change depending on project requirements.*
 
-## 📁 Repository Structure
+## # Repository Structure
 
 ```text
 web-security-roadmap/
