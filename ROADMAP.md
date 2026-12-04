@@ -27,49 +27,49 @@ This collaboration aims to build practical projects that combine:
 
 ### Project 01: Password Security Analyzer
 
-Build a web application that evaluates password security.
+Build a client-side educational web application that evaluates basic password characteristics. Passwords must never be sent to a server, stored, or logged.
 
 **Web Developer Tasks:**
-- [ ] Design responsive UI.
-- [ ] Build password input interface.
-- [ ] Implement password strength indicator.
-- [ ] Develop backend API.
-- [ ] Create security analysis results page.
+- [x] Design a responsive UI and password input interface.
+- [x] Implement a live password strength indicator and checklist.
+- [x] Provide password improvement suggestions.
+- [x] Keep all checks client-side with no backend or persistence.
 
 **Cybersecurity Tasks:**
-- [ ] Study password security principles.
-- [ ] Implement password entropy estimation.
-- [ ] Create common-password detection using safe datasets.
-- [ ] Research password storage best practices.
+- [x] Document password security principles and safe password-manager practices.
+- [x] Implement a clearly qualified, pattern-adjusted entropy estimate.
+- [x] Add a small, local-only set of common password examples.
+- [x] Document that passwords must never be collected, stored, or reused.
 
 **Features:**
-- Password strength checker.
-- Password entropy estimation.
-- Security recommendations.
-- Password security education.
+- Basic password strength checker and criteria checklist.
+- Rough, explicitly qualified entropy estimate that adjusts for common examples, repeated units, and obvious sequences.
+- Improvement suggestions and common-example warning.
+- Client-side-only analysis and privacy guidance.
+- The entropy estimate remains heuristic and is not a security guarantee.
 
 ### Project 02: Phishing Awareness Simulator
 
-Build an educational platform for phishing awareness.
+Build a browser-only awareness quiz using fictional messages. Do not send email, create active links, or collect personal information.
 
 **Web Developer Tasks:**
-- [ ] Create landing page.
-- [ ] Build quiz interface.
-- [ ] Implement scoring system.
-- [ ] Create user dashboard.
-- [ ] Store quiz progress.
+- [x] Create a responsive educational landing page.
+- [x] Build an interactive quiz interface.
+- [x] Implement scoring and progress tracking.
+- [x] Create a local learning dashboard without user accounts.
+- [x] Store aggregate quiz scores and completion dates in browser storage, with a clear option.
 
 **Cybersecurity Tasks:**
-- [ ] Research phishing techniques.
-- [ ] Create safe phishing email examples.
-- [ ] Develop phishing awareness scenarios.
-- [ ] Document common phishing indicators.
+- [x] Document common phishing indicators.
+- [x] Create fictional, non-interactive message examples.
+- [x] Develop scenarios with feedback and safe verification advice.
+- [x] Use reserved `.invalid` sender domains and no active destinations.
 
 **Features:**
-- Phishing awareness quiz.
-- Simulated email examples.
-- Learning materials.
-- Score and progress tracking.
+- Phishing awareness quiz with suspicious and likely legitimate scenarios.
+- Static fictional email examples and explanations.
+- Local dashboard and persistent aggregate progress; no account or network sync.
+- Learning reminders for independently verifying unexpected messages.
 
 ---
 
@@ -82,27 +82,26 @@ Build an educational platform for phishing awareness.
 Build an authentication system following security best practices.
 
 **Web Developer Tasks:**
-- [ ] Create registration system.
-- [ ] Implement login and logout.
-- [ ] Integrate database.
-- [ ] Implement session management.
-- [ ] Build user profile dashboard.
-- [ ] Implement MFA.
+- [x] Create registration system.
+- [x] Implement login and logout.
+- [x] Integrate PostgreSQL for users and server-side sessions.
+- [x] Rotate sessions after authentication and configure protected cookies.
+- [x] Build a user profile dashboard.
+- [x] Implement TOTP MFA setup, verification, and disable flow.
 
 **Cybersecurity Tasks:**
-- [ ] Review authentication architecture.
-- [ ] Perform threat modeling.
-- [ ] Review session security.
-- [ ] Test rate limiting.
-- [ ] Audit authorization controls.
+- [x] Document the authentication architecture and threat model.
+- [x] Apply password hashing, CSRF protection, and MFA-secret encryption.
+- [x] Review session security and rotate identifiers after authentication.
+- [x] Test rate limiting and key authentication flows.
+- [x] Enforce and test server-side role authorization.
 
 **Features:**
-- Secure registration.
-- Login and logout.
-- Multi-factor authentication.
-- Session management.
-- Login history.
-- Role-based access control.
+- Registration, login, and logout with Argon2id password hashing.
+- PostgreSQL-backed users and server-side sessions.
+- Optional TOTP MFA with encrypted secrets and replay protection.
+- CSRF protection, rate limits, and role-based access control.
+- Login history remains planned; the project is not production-ready.
 
 ---
 

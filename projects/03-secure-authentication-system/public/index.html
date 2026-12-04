@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <title>Secure Authentication System - TheCryMen</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">TheCryMen · Project 03</p>
+    <h1>Secure Authentication System</h1>
+    <p class="intro">A learning project for server-side accounts, protected sessions, and optional authenticator-app MFA.</p>
+    <p class="safety-note"><strong>Local demo:</strong> use a unique test password. Do not use a password from a real account.</p>
+    <p id="announcement" class="announcement" role="status" aria-live="polite"></p>
+
+    <section id="auth-panel" class="panel" aria-label="Account access">
+      <div class="tabs" role="group" aria-label="Choose account action">
+        <button class="tab" type="button" data-view="login" aria-pressed="true">Sign in</button>
+        <button class="tab" type="button" data-view="register" aria-pressed="false">Create account</button>
+      </div>
+
+      <form id="login-form">
+        <h2>Sign in</h2>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" maxlength="254" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+
+      <form id="register-form" hidden>
+        <h2>Create a test account</h2>
+        <label for="register-email">Email</label>
+        <input id="register-email" name="email" type="email" autocomplete="username" maxlength="254" required>
+        <label for="register-password">Password</label>
+        <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" aria-describedby="password-help" required>
+        <p id="password-help" class="help">Use 12 to 128 characters. A unique passphrase is recommended.</p>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+    </section>
+
+    <section id="mfa-challenge" class="panel" aria-labelledby="mfa-challenge-title" hidden>
+      <h2 id="mfa-challenge-title">Authenticator verification</h2>
+      <p>Enter the current six-digit code from your authenticator app.</p>
+      <form id="mfa-login-form">
+        <label for="login-token">Authentication code</label>
+        <input id="login-token" name="token" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required>
+        <button class="primary" type="submit">Verify and sign in</button>
+      </form>
+    </section>
+
+    <section id="dashboard" class="panel" aria-labelledby="dashboard-title" hidden>
+      <div class="dashboard-header">
+        <div>
+          <p class="eyebrow">Account</p>
+          <h2 id="dashboard-title">Your profile</h2>
+        </div>
+        <button id="logout" type="button">Sign out</button>
+      </div>
+      <dl class="profile">
+        <dt>Email</dt>
+        <dd id="profile-email"></dd>
+        <dt>Role</dt>
+        <dd id="profile-role"></dd>
+        <dt>MFA</dt>
+        <dd id="profile-mfa"></dd>
+      </dl>
+
+      <section class="mfa-settings" aria-labelledby="mfa-settings-title">
+        <h3 id="mfa-settings-title">Authenticator app</h3>
+        <p id="mfa-status" class="help"></p>
+        <button id="setup-mfa" type="button" class="primary">Set up MFA</button>
+        <div id="mfa-setup" hidden>
+          <p>Scan this code in your authenticator app, or enter the key manually. Keep it private.</p>
+          <img id="mfa-qr" class="qr-code" alt="Authenticator setup QR code">
+          <p>Manual setup key: <code id="mfa-secret"></code></p>
+          <form id="mfa-confirm-form">
+            <label for="setup-token">Enter a code to confirm setup</label>
+            <input id="setup-token" name="token" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required>
+            <button class="primary" type="submit">Confirm MFA</button>
+          </form>
+        </div>
+        <form id="mfa-disable-form" hidden>
+          <label for="disable-token">Current code to disable MFA</label>
+          <input id="disable-token" name="token" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required>
+          <button type="submit">Disable MFA</button>
+        </form>
+      </section>
+
+      <section id="admin-panel" class="admin-panel" aria-labelledby="admin-title" hidden>
+        <h3 id="admin-title">Admin summary</h3>
+        <p id="admin-summary"></p>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

@@ -49,9 +49,9 @@ This roadmap is designed to be implemented in stages over a period of approximat
 
 | No. | Project | Main Focus | Status |
 |---|---|---|---|
-| 01 | Password Security Analyzer | Password security awareness | Done |
-| 02 | Phishing Awareness Simulator | Security education | ⬜ Not Started |
-| 03 | Secure Authentication System | Secure web development | ⬜ Not Started |
+| 01 | Password Security Analyzer | Password security awareness | 🟩 Completed |
+| 02 | Phishing Awareness Simulator | Security education | 🟩 Completed |
+| 03 | Secure Authentication System | Secure web development | 🟨 In Progress |
 | 04 | Web Security Scanner | Defensive security testing | ⬜ Not Started |
 | 05 | Vulnerability Management Platform | Vulnerability tracking | ⬜ Not Started |
 | 06 | Mini CTF Platform | Cybersecurity learning | ⬜ Not Started |
@@ -59,7 +59,7 @@ This roadmap is designed to be implemented in stages over a period of approximat
 | 08 | Bug Bounty Management Platform | Vulnerability reporting | ⬜ Not Started |
 | 09 | Cyber Range / Security Lab | Controlled security practice | ⬜ Not Started |
 
-For detailed tasks and milestones, see **[ROADMAP.md](./ROADMAP.md)**.
+Project 01 provides client-side password checks and a qualified entropy estimate; passwords are never sent or stored. Project 02 is a local awareness quiz with fictional examples and browser-only progress. Project 03 adds a PostgreSQL-backed authentication service with server-side sessions and optional MFA. See the [Project 01 README](./projects/01-password-security-analyzer/README.md), [Project 02 README](./projects/02-phishing-awareness-simulator/README.md), [Project 03 README](./projects/03-secure-authentication-system/README.md), and **[ROADMAP.md](./ROADMAP.md)** for details.
 
 ## # Tech Stack
 
